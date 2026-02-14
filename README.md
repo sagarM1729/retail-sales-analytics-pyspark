@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Retail Sales Analytics - PySpark ETL Pipeline
 
 ## Project Overview
@@ -312,3 +313,7 @@ When analyzing performance in Spark UI:
 
 ## Conclusion
 This project demonstrates a production-ready PySpark ETL pipeline with proper data layering, performance optimizations, and comprehensive data quality checks. The Bronze-Silver-Gold architecture provides a scalable foundation for enterprise data analytics workloads.
+=======
+# meshram.sagar
+Capstone projects for meshram.sagar@neuleap.ai
+>>>>>>> 2b23257f6a11240daa030424dc036f3ddcf7e20a
